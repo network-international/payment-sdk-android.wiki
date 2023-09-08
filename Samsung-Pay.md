@@ -101,11 +101,14 @@ Next, you'll need to import the payment SDK and implement the SamsungPayResponse
 
 ### Initiating the Samsung Pay Payment
 
-To initiate a Samsung Pay payment, call the launchSamsungPay method with the necessary parameters, including the Order received from N-Genius and your merchant identifier.
+To initiate a Samsung Pay payment, call the `launchSamsungPay` method with the necessary parameters, including the Order received from N-Genius and your merchant identifier.
 
 ``` kotlin
+import payment.sdk.android.PaymentClient
+
 @WorkerThread
 fun initiateSamsungPay(order: Order) {
+    val paymentClient = PaymentClient(context = activity, serviceId = "your service id")
     val merchantName = "Your Merchant Name"
     paymentClient.launchSamsungPay(order = order, merchantName = merchantName, samsungPayResponse = this)
 }
