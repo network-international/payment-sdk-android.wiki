@@ -1,7 +1,5 @@
 > **Warning:** This feature is available in version 3.1.0, but it is still in its early stages. Users may encounter bugs and issues while using it.
 
-# Customizing Colors in Payment SDK for Android
-
 To customize the colors in the Payment SDK for Android, developers can override specific color resources. Below is a list of available color resources and their default values:
 
 | Resource Name                           | Description                 | Default Value |
