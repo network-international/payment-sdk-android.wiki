@@ -74,7 +74,7 @@ SavedCardPaymentRequest.builder()
 
 #### Step 3: Initialize SavedCardPaymentLauncher
 
-Once the SavedCardPaymentRequest is created, initialize the SavedCardPaymentLauncher to handle the payment process. The launcher requires a callback to handle the payment result, which will return a PaymentsResult.
+Once the SavedCardPaymentRequest is created, initialize the SavedCardPaymentLauncher to handle the payment process. The launcher requires a callback to handle the payment result, which will return a [PaymentsResult](https://github.com/network-international/payment-sdk-android/wiki/PaymentsResult).
 
 Example:
 
