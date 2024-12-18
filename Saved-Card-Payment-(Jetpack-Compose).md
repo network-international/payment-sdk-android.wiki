@@ -105,7 +105,7 @@ In your Composable function, create the `rememberSavedCardPaymentLauncher` which
 Example:
 
 ``` kotlin
-val launcher by rememberSavedCardPaymentLauncher { result ->
+val launcher = rememberSavedCardPaymentLauncher { result ->
     // Handle the payment result of type [PaymentsResult]
 }
 ```
