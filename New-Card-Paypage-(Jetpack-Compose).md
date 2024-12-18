@@ -76,7 +76,7 @@ In your Composable function, create the `rememberPaymentsLauncher` which remembe
 Example:
 
 ``` kotlin
-val paymentsLauncher by rememberPaymentsLauncher { result ->
+val paymentsLauncher = rememberPaymentsLauncher { result ->
     // Handle the payment result of type [PaymentsResult]
 }
 ```
